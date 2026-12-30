@@ -1,0 +1,14 @@
+{
+  "name": "handoff-playbook",
+  "description": "From design to merged code with an AI assistant and a coding agent, with the project's repository as the team's shared storage.",
+  "owner": {
+    "name": "The handoff-playbook authors"
+  },
+  "plugins": [
+    {
+      "name": "handoff-playbook",
+      "source": "./plugins/handoff-playbook",
+      "description": "Design in the repository, hand-offs a coding agent can build from in one go, builds with omp in Herdr, the check before a merge, and advice on models and settings. One skill for each stage."
+    }
+  ]
+}

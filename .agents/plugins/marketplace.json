@@ -1,0 +1,20 @@
+{
+  "name": "handoff-playbook",
+  "interface": {
+    "displayName": "Hand-off playbook"
+  },
+  "plugins": [
+    {
+      "name": "handoff-playbook",
+      "source": {
+        "source": "local",
+        "path": "./plugins/handoff-playbook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

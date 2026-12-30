@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "handoff-playbook",
+  "description": "From design to merged code, for a team that shares one repository: the design lives in the repository, a hand-off in docs/handoffs tells any coding agent what to build, the assistant can run the omp agent to build it, and every build is checked against its hand-off before it merges. One skill for each stage.",
+  "author": {
+    "name": "The handoff-playbook authors"
+  },
+  "homepage": "https://github.com/mainuli/handoff-playbook",
+  "repository": "https://github.com/mainuli/handoff-playbook",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "hand-off",
+    "coding-agent",
+    "workflow",
+    "review"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hand-off playbook",
+        "shortDescription": "From design to merged code, with the repository as the team's shared storage.",
+        "longDescription": "Design in the repository, hand-offs a coding agent can build from in one go, builds with omp in Herdr, the check before a merge, a queue of builds, and advice on models and settings. One skill for each stage.",
+        "developerName": "The handoff-playbook authors",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/mainuli/handoff-playbook",
+        "defaultPrompt": [
+          "Where do things stand on this project?",
+          "Write the hand-off for the approved design.",
+          "Check this pull request against its hand-off."
+        ]
+      }
+    }
+  }
+}
